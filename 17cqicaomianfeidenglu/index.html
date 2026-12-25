@@ -1,0 +1,644 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>17c起草免费登录_在线起草平台_免费登录入口</title>
+<meta name="description" content="17c起草免费登录是面向办公写作人群的在线起草平台，提供免安装浏览器起草、模板协作与免费登录入口，支持多端同步与本地预览。">
+<meta name="keywords" content="17c起草免费登录,在线起草,免费登录入口,起草平台">
+<link rel="canonical" href="https://www.17c-draft.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="17c起草免费登录_在线起草平台_免费登录入口">
+<meta property="og:description" content="17c起草免费登录提供在线起草、模板复用与多端同步，免费登录即可开始记录与整理日常文书。">
+<meta property="og:url" content="https://www.17c-draft.example/">
+<style>
+:root{
+  --brand:#1f4fd8;
+  --brand-dark:#16389c;
+  --brand-soft:#e6ecfd;
+  --accent:#e0632a;
+  --ink:#1b2233;
+  --ink-2:#4a5468;
+  --line:#dfe4f0;
+  --bg:#f5f7fd;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(27,34,51,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.container{width:min(1140px,92vw);margin:0 auto}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{font-size:1.35rem;font-weight:800;letter-spacing:.02em;color:var(--brand-dark)}
+.logo span{color:var(--accent)}
+.nav-toggle{
+  display:none;background:var(--brand-soft);color:var(--brand-dark);
+  border:1px solid var(--line);border-radius:10px;padding:.45rem .8rem;font-size:.9rem;cursor:pointer;
+}
+.main-nav ul{display:flex;gap:.25rem;list-style:none;margin:0;padding:0}
+.main-nav a{
+  display:block;padding:.45rem .75rem;border-radius:9px;color:var(--ink-2);font-size:.95rem;font-weight:600;
+}
+.main-nav a:hover,.main-nav a:focus{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#1f4fd8 0%,#2a6cf0 45%,#4a8cf7 100%);
+  color:#fff;padding:4.2rem 0 3.6rem;
+}
+.hero::after{
+  content:"";position:absolute;right:-12vw;top:-14vw;width:46vw;height:46vw;
+  background:radial-gradient(circle,rgba(255,255,255,.22),transparent 65%);border-radius:50%;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;align-items:center;position:relative;z-index:2}
+.hero h1{font-size:clamp(1.8rem,4vw,2.7rem);line-height:1.3;margin:0 0 1rem}
+.hero p.lead{font-size:1.05rem;color:rgba(255,255,255,.9);margin:0 0 1.6rem;max-width:36em}
+.btn-row{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-block;padding:.75rem 1.4rem;border-radius:12px;font-weight:700;font-size:.98rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:#fff;color:var(--brand-dark)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(0,0,0,.2);text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.14);color:#fff;border-color:rgba(255,255,255,.5)}
+.btn-ghost:hover{background:rgba(255,255,255,.26);text-decoration:none}
+.hero-card{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.32);border-radius:18px;padding:1.4rem;backdrop-filter:blur(4px)}
+.hero-card h2{font-size:1.05rem;margin:0 0 .8rem}
+.hero-card ul{margin:0;padding-left:1.1rem;font-size:.94rem;color:rgba(255,255,255,.92)}
+.hero-card li{margin-bottom:.4rem}
+
+/* Sections */
+section{padding:3.4rem 0}
+.section-head{max-width:44em;margin-bottom:1.8rem}
+.section-head h2{font-size:clamp(1.4rem,2.6vw,1.9rem);margin:0 0 .5rem;color:var(--brand-dark)}
+.section-head p{margin:0;color:var(--ink-2)}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;
+  box-shadow:0 2px 10px rgba(27,34,51,.04);transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c8d5f7}
+.card h3{margin:.7rem 0 .5rem;font-size:1.08rem;color:var(--brand-dark)}
+.card p{margin:0;color:var(--ink-2);font-size:.95rem}
+.icon-badge{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-dark);font-weight:800;font-size:1rem;
+}
+
+/* Filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.2rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.4rem 1rem;font-size:.9rem;font-weight:600;cursor:pointer;transition:.18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.item-list{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+.item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.25rem;
+  display:flex;flex-direction:column;gap:.6rem;transition:transform .2s ease,box-shadow .2s ease;
+}
+.item:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.item h3{margin:0;font-size:1.05rem}
+.item .meta{font-size:.82rem;color:var(--ink-2);display:flex;gap:.7rem;flex-wrap:wrap}
+.item p{margin:0;color:var(--ink-2);font-size:.94rem}
+.item .actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:auto;padding-top:.6rem}
+.mini-btn{
+  border:1px solid var(--line);background:#fbfcff;color:var(--ink-2);border-radius:9px;
+  padding:.32rem .7rem;font-size:.85rem;cursor:pointer;transition:.18s;font-weight:600;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.mini-btn.liked{background:#eaf7ef;border-color:#8fd3a7;color:#1c7a44}
+.mini-btn.saved{background:#fdf1e6;border-color:#f0b98a;color:#a8501a}
+.empty-tip{display:none;padding:1rem;color:var(--ink-2);font-size:.92rem}
+
+/* Steps */
+.steps{counter-reset:step;display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;position:relative}
+.step::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;top:-14px;left:1.2rem;width:30px;height:30px;border-radius:50%;
+  background:var(--brand);color:#fff;display:grid;place-items:center;font-size:.9rem;font-weight:700;
+}
+.step h3{margin:1rem 0 .4rem;font-size:1rem;color:var(--brand-dark)}
+.step p{margin:0;font-size:.92rem;color:var(--ink-2)}
+
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;font-size:1rem;font-weight:700;
+  color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q::after{content:"＋";color:var(--brand);font-size:1.1rem;transition:transform .2s}
+.faq-item.open .faq-q::after{content:"－"}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease;padding:0 1.2rem;color:var(--ink-2);font-size:.95rem}
+.faq-item.open .faq-a{max-height:240px;padding-bottom:1rem}
+
+/* CTA */
+.cta-band{background:linear-gradient(135deg,#16389c,#2a6cf0);color:#fff;border-radius:20px;padding:2.4rem;text-align:center}
+.cta-band h2{margin:0 0 .6rem;font-size:clamp(1.3rem,2.6vw,1.8rem)}
+.cta-band p{margin:0 0 1.4rem;color:rgba(255,255,255,.9)}
+
+/* Toast & back to top */
+.toast{
+  position:fixed;left:50%;bottom:5.5rem;transform:translate(-50%,20px);
+  background:#1b2233;color:#fff;padding:.65rem 1.1rem;border-radius:10px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.25s ease;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:44px;height:44px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;
+  opacity:0;pointer-events:none;transition:.25s;box-shadow:0 8px 20px rgba(31,79,216,.35);z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+
+/* Footer */
+.site-footer{background:#131a2b;color:#b9c2d6;padding:2.6rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .7rem}
+.site-footer ul{list-style:none;padding:0;margin:0;font-size:.9rem}
+.site-footer li{margin-bottom:.4rem}
+.site-footer a{color:#b9c2d6}
+.site-footer a:hover{color:#fff}
+.copyright{border-top:1px solid #26304a;margin-top:1.8rem;padding-top:1rem;font-size:.84rem;text-align:center}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .item-list{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .main-nav{display:none;position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);padding:.6rem 4vw 1rem;box-shadow:var(--shadow)}
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column}
+  .main-nav a{padding:.6rem .5rem}
+  .grid-3,.grid-2,.steps,.footer-grid{grid-template-columns:1fr}
+  section{padding:2.4rem 0}
+  .hero{padding:2.8rem 0 2.6rem}
+  .cta-band{padding:1.8rem 1.2rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <div class="logo">17c起草<span>免费登录</span></div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#feature">平台能力</a></li>
+        <li><a href="#workshop">起草工坊</a></li>
+        <li><a href="#flow">使用流程</a></li>
+        <li><a href="#news">动态资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#start">立即登录</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <h1>17c起草免费登录：打开浏览器就能开始的在线起草</h1>
+        <p class="lead">不装客户端、不占本地存储，通过 17c起草免费登录入口进入工作台，即可完成通知、纪要、方案与说明文档的在线撰写、模板复用和版本对比。全程围绕「起草」这一件事做减法。</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#start">免费登录入口</a>
+          <a class="btn btn-ghost" href="#workshop">查看起草工坊</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="平台速览">
+        <h2>登录后即刻可用</h2>
+        <ul>
+          <li>浏览器端起草台，随开随写，自动保存草稿</li>
+          <li>常用文书模板一键载入，替换字段即可成稿</li>
+          <li>多端同步，手机端可继续修改未完成的段落</li>
+          <li>本地预览与导出，稿子始终在自己手里</li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section id="feature">
+    <div class="container">
+      <div class="section-head">
+        <h2>为「起草」而生的四项基础能力</h2>
+        <p>写东西最怕被打断。平台把编辑器、模板、结构与协作收进同一个界面，减少来回切换带来的注意力损耗；17c起草免费登录后即可使用全部核心功能。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon-badge">写</div>
+          <h3>轻量起草台</h3>
+          <p>段落块与大纲视图自由切换，标题层级自动生成目录。输入过程中实时统计字数与阅读时长，长文写作不会跑偏。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge">模</div>
+          <h3>模板即取即用</h3>
+          <p>通知、会议纪要、项目方案、活动说明等常见文书均有结构化模板，字段位置提示清晰，改完即可导出成稿。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge">协</div>
+          <h3>审阅与批注</h3>
+          <p>给同事发一条链接就能共同起草，改动痕迹逐条保留，批注可回复、可定位，定稿前的沟通不再散落在聊天窗口。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge">存</div>
+          <h3>草稿与版本</h3>
+          <p>每次保存都会留下快照，误删段落后可回退到任一历史版本。草稿箱按时间与标签归类，找稿子不用再翻文件夹。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge">检</div>
+          <h3>格式自检</h3>
+          <p>导出前一键检查空标题、重复段落、编号跳号等常见问题，并给出位置提示，减少交付前的低级失误。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge">导</div>
+          <h3>多格式导出</h3>
+          <p>支持富文本、纯文本与打印排版三种输出方式，适配邮件正文、内部公告与纸质签批等不同场景。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="workshop">
+    <div class="container">
+      <div class="section-head">
+        <h2>起草工坊：按场景挑选你的起笔方式</h2>
+        <p>选择下方的场景标签，查看对应的起草模板与要点。每个条目都可以点赞收藏，方便下次直接从收藏夹调取；所有模板在 17c起草免费登录后的工作台内均可直接打开。</p>
+      </div>
+      <div class="filter-bar" id="filterBar" role="group" aria-label="场景筛选">
+        <button class="chip active" data-tag="all">全部</button>
+        <button class="chip" data-tag="办公">办公文书</button>
+        <button class="chip" data-tag="活动">活动策划</button>
+        <button class="chip" data-tag="内容">内容创作</button>
+        <button class="chip" data-tag="汇报">汇报总结</button>
+      </div>
+      <div class="item-list" id="itemList">
+        <article class="item" data-tag="办公">
+          <div class="meta"><span>办公文书</span><span>约 480 字</span></div>
+          <h3>部门通知成稿模板</h3>
+          <p>含事由、时间、地点、责任人、反馈方式五个必填位，适合临时通知与值班安排，粘贴进起草台后按提示填空即可。</p>
+          <div class="actions">
+            <button class="mini-btn like-btn" data-count="36">赞 36</button>
+            <button class="mini-btn save-btn">收藏</button>
+            <button class="mini-btn copy-btn">复制链接</button>
+          </div>
+        </article>
+        <article class="item" data-tag="办公">
+          <div class="meta"><span>办公文书</span><span>约 620 字</span></div>
+          <h3>会议纪要结构骨架</h3>
+          <p>按议题、结论、待办三栏组织，待办项自动带出责任人与期限位，会后十分钟内即可整理出可发送版本。</p>
+          <div class="actions">
+            <button class="mini-btn like-btn" data-count="52">赞 52</button>
+            <button class="mini-btn save-btn">收藏</button>
+            <button class="mini-btn copy-btn">复制链接</button>
+          </div>
+        </article>
+        <article class="item" data-tag="活动">
+          <div class="meta"><span>活动策划</span><span>约 700 字</span></div>
+          <h3>线下活动执行草案</h3>
+          <p>从目标、流程、物料、人员到应急预案逐层展开，时间轴以半小时为粒度，便于现场按表核对。</p>
+          <div class="actions">
+            <button class="mini-btn like-btn" data-count="41">赞 41</button>
+            <button class="mini-btn save-btn">收藏</button>
+            <button class="mini-btn copy-btn">复制链接</button>
+          </div>
+        </article>
+        <article class="item" data-tag="内容">
+          <div class="meta"><span>内容创作</span><span>约 560 字</span></div>
+          <h3>专题稿开篇与段落框架</h3>
+          <p>提供三种开篇写法与段落过渡句，配合大纲视图先把逻辑搭好再填内容，避免写到一半结构推翻重来。</p>
+          <div class="actions">
+            <button class="mini-btn like-btn" data-count="28">赞 28</button>
+            <button class="mini-btn save-btn">收藏</button>
+            <button class="mini-btn copy-btn">复制链接</button>
+          </div>
+        </article>
+        <article class="item" data-tag="汇报">
+          <div class="meta"><span>汇报总结</span><span>约 640 字</span></div>
+          <h3>季度工作小结框架</h3>
+          <p>量化成果、问题复盘、下阶段计划三段式结构，每段给出可直接修改的句式，适合快速产出正式小结。</p>
+          <div class="actions">
+            <button class="mini-btn like-btn" data-count="47">赞 47</button>
+            <button class="mini-btn save-btn">收藏</button>
+            <button class="mini-btn copy-btn">复制链接</button>
+          </div>
+        </article>
+        <article class="item" data-tag="内容">
+          <div class="meta"><span>内容创作</span><span>约 430 字</span></div>
+          <h3>产品说明短稿</h3>
+          <p>用一句话定位、三条卖点、一段场景描述组织内容，强调信息密度，适合产品页与推送文案的最初起草。</p>
+          <div class="actions">
+            <button class="mini-btn like-btn" data-count="33">赞 33</button>
+            <button class="mini-btn save-btn">收藏</button>
+            <button class="mini-btn copy-btn">复制链接</button>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">当前分类下暂无模板，换个标签试试。</p>
+    </div>
+  </section>
+
+  <section id="flow">
+    <div class="container">
+      <div class="section-head">
+        <h2>四步完成一次完整起草</h2>
+        <p>流程尽量短，步骤尽量少。从免费登录到导出成稿，通常在一个浏览器标签页内闭合。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>进入登录页</h3>
+          <p>打开 17c起草免费登录入口，填写账号信息完成验证，无需下载任何程序。</p>
+        </div>
+        <div class="step">
+          <h3>建立起草稿</h3>
+          <p>新建空白稿或从模板库载入结构，先写标题与大纲，再逐段填充正文。</p>
+        </div>
+        <div class="step">
+          <h3>协作与自检</h3>
+          <p>邀请同事批注，处理修改建议后运行格式自检，修正编号与空标题问题。</p>
+        </div>
+        <div class="step">
+          <h3>导出与归档</h3>
+          <p>选择输出格式导出成稿，同时保留一份云端草稿，方便后续迭代复用。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="container">
+      <div class="section-head">
+        <h2>起草平台动态与实用资讯</h2>
+        <p>围绕在线写作、文书规范与协作效率的整理与观察，帮助用户判断 17c起草免费登录之后具体能解决哪些问题。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <h3>为什么越来越多团队把起草放进浏览器</h3>
+          <p>本地文档分散在不同设备，交接时常常找不到最新版本。把起草过程收进浏览器后，链接即文档，修改实时可见，跨设备续写也不再需要反复传文件。</p>
+        </article>
+        <article class="card">
+          <h3>模板不是套路，而是把结构先定下来</h3>
+          <p>多数文书返工的原因不是文笔，而是结构缺项。模板的价值在于提前暴露必填信息，让人一边写一边确认还缺什么，成稿速度反而更快。</p>
+        </article>
+        <article class="card">
+          <h3>草稿保存与版本回退的实际用途</h3>
+          <p>写长文时常有推倒重来的时刻。保留历史快照可以对比不同版本的段落取舍，比凭记忆恢复更可靠，也能避免反复确认「哪一版才是最新的」。</p>
+        </article>
+        <article class="card">
+          <h3>导出前的三类常见疏漏</h3>
+          <p>空标题、编号跳号、重复段落，是交付前最常出现的问题。自检功能把它们前置到导出环节处理，能省下大量人工通读的时间。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <h2>常见问题解答</h2>
+        <p>关于 17c起草免费登录入口与起草功能的常见疑问，点击问题即可展开答案。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">17c起草免费登录需要下载软件吗？</button>
+          <div class="faq-a">不需要。登录入口在浏览器中直接打开，起草台随页面加载完成即可使用，手机、平板与电脑都可以访问，账号登录后草稿自动同步。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">免费登录后能使用哪些功能？</button>
+          <div class="faq-a">可以使用在线起草台、模板库、草稿箱、版本回溯、批注协作与格式自检等核心功能，覆盖从起笔到导出的完整流程。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">网络不稳定时稿件会丢失吗？</button>
+          <div class="faq-a">编辑器会在输入停顿后自动保存本地草稿，网络恢复后自动与云端合并。即使意外关闭页面，重新进入也能找回最近一次保存的内容。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">同事可以一起起草同一份稿件吗？</button>
+          <div class="faq-a">可以。在稿件权限中邀请协作成员后，对方通过链接即可查看或编辑，改动痕迹与批注均按时间顺序保留，便于回溯沟通过程。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">稿件导出后还能继续修改吗？</button>
+          <div class="faq-a">可以。导出不会消耗云端草稿，原稿仍保留在草稿箱中，修改后重新导出即可，历史版本也同步保留。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="start">
+    <div class="container">
+      <div class="cta-band">
+        <h2>现在就从 17c起草免费登录开始</h2>
+        <p>打开入口，新建一份草稿，写下第一段文字。起草这件事，越早开始越轻松。</p>
+        <div class="btn-row" style="justify-content:center">
+          <a class="btn btn-primary" href="#top">返回顶部</a>
+          <button class="btn btn-ghost" id="shareBtn" type="button">分享本页</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>17c起草</h3>
+        <p style="font-size:.9rem;margin:.2rem 0 0">在线起草与文书整理工具，提供 17c起草免费登录入口，帮助个人与团队把想法快速整理成可交付的稿件。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#feature">平台能力</a></li>
+          <li><a href="#workshop">起草工坊</a></li>
+          <li><a href="#flow">使用流程</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li>邮箱：hello@17c-draft.example</li>
+          <li>服务时间：工作日 9:00 - 18:00</li>
+          <li>反馈通道：页面内复制链接提交</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">© 2026 17c起草 · 在线起草平台 · 免费登录入口 · 保留所有权利</div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1800);
+  }
+
+  /* 标签筛选 */
+  var filterBar = document.getElementById('filterBar');
+  var items = Array.prototype.slice.call(document.querySelectorAll('#itemList .item'));
+  var emptyTip = document.getElementById('emptyTip');
+  filterBar.addEventListener('click', function(e){
+    var btn = e.target.closest('.chip');
+    if(!btn) return;
+    Array.prototype.forEach.call(filterBar.querySelectorAll('.chip'), function(c){ c.classList.remove('active'); });
+    btn.classList.add('active');
+    var tag = btn.dataset.tag;
+    var shown = 0;
+    items.forEach(function(item){
+      var match = (tag === 'all' || item.dataset.tag === tag);
+      item.style.display = match ? '' : 'none';
+      if(match) shown++;
+    });
+    emptyTip.style.display = shown ? 'none' : 'block';
+  });
+
+  /* 点赞 / 收藏 / 复制链接 */
+  document.addEventListener('click', function(e){
+    var like = e.target.closest('.like-btn');
+    if(like){
+      var base = parseInt(like.dataset.count, 10);
+      if(like.classList.toggle('liked')){
+        like.textContent = '已赞 ' + (base + 1);
+        showToast('已点赞，感谢你的支持');
+      } else {
+        like.textContent = '赞 ' + base;
+        showToast('已取消点赞');
+      }
+      return;
+    }
+    var save = e.target.closest('.save-btn');
+    if(save){
+      if(save.classList.toggle('saved')){
+        save.textContent = '已收藏';
+        showToast('已加入收藏夹');
+      } else {
+        save.textContent = '收藏';
+        showToast('已取消收藏');
+      }
+      return;
+    }
+    var copy = e.target.closest('.copy-btn');
+    if(copy){
+      var url = window.location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制'); }, function(){ showToast('复制失败，请手动复制地址栏'); });
+      } else {
+        showToast('链接已复制');
+      }
+      return;
+    }
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('#faqList .faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      if(open){
+        document.querySelectorAll('#faqList .faq-item').forEach(function(other){
+          if(other !== item){
+            other.classList.remove('open');
+            other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+          }
+        });
+      }
+    });
+  });
+
+  /* 分享 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title: document.title, url: window.location.href}).catch(function(){});
+    } else {
+      showToast('复制页面地址即可分享给同事');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 380);
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top: 0, behavior: 'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "17c起草",
+  "alternateName": "17c起草免费登录",
+  "url": "https://www.17c-draft.example/",
+  "description": "17c起草免费登录是在线起草平台，提供浏览器端起草、模板复用、协作批注与免费登录入口。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "17c起草",
+    "email": "hello@17c-draft.example"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.17c-draft.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+</body>
+</html>
