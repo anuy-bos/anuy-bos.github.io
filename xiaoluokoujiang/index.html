@@ -1,0 +1,918 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>小萝抠浆自愈mv_治愈系动画MV制作_情绪疗愈短片</title>
+<meta name="description" content="小萝抠浆自愈mv 专注治愈系动画MV与情绪疗愈短片创作，用手工抠浆拼贴与轻柔配乐记录日常情绪的自愈过程，每月更新原创作品与幕后手记。">
+<meta name="theme-color" content="#16645a">
+<meta property="og:title" content="小萝抠浆自愈mv_治愈系动画MV制作_情绪疗愈短片">
+<meta property="og:description" content="手工抠浆 × 拼贴质感 × 原创配乐，每一支短片都是一次温和的自我修复。">
+<meta property="og:type" content="website">
+<style>
+  :root{
+    --ink:#0f2320;
+    --ink-2:#3a5650;
+    --brand:#16645a;
+    --brand-d:#0e3b35;
+    --accent:#ff8a6b;
+    --accent-2:#ffd166;
+    --line:#dfe7e4;
+    --bg:#f4f7f6;
+    --card:#ffffff;
+    --radius:16px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:system-ui,-apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+    background:var(--bg);
+    color:var(--ink);
+    line-height:1.78;
+    font-size:1rem;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:var(--brand);text-decoration:none;transition:color .2s}
+  a:hover{color:var(--brand-d)}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+  h1,h2,h3{line-height:1.35;font-weight:800;letter-spacing:-.01em}
+  .container{width:100%;max-width:1160px;margin:0 auto;padding:0 1.25rem}
+
+  /* ---------- Header ---------- */
+  .site-header{
+    position:sticky;top:0;z-index:60;
+    background:rgba(244,247,246,.9);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .header-inner{
+    display:flex;align-items:center;justify-content:space-between;
+    gap:1rem;min-height:4.1rem;position:relative;
+  }
+  .logo{
+    display:inline-flex;align-items:center;gap:.55rem;
+    font-size:1.1rem;font-weight:800;color:var(--brand-d);
+    letter-spacing:.01em;
+  }
+  .logo::before{
+    content:"";width:.72rem;height:.72rem;border-radius:50%;
+    background:linear-gradient(140deg,var(--brand),var(--accent));
+    box-shadow:0 0 0 4px rgba(22,100,90,.12);
+  }
+  .nav-toggle{
+    display:none;border:1px solid var(--line);background:#fff;color:var(--brand-d);
+    border-radius:999px;padding:.45rem 1.05rem;font-size:.86rem;font-weight:600;
+    cursor:pointer;transition:.2s;
+  }
+  .nav-toggle:hover{border-color:var(--brand)}
+  .main-nav{display:flex;align-items:center;gap:.15rem}
+  .main-nav a{
+    padding:.42rem .78rem;border-radius:999px;font-size:.9rem;font-weight:600;
+    color:var(--ink-2);
+  }
+  .main-nav a:hover{background:rgba(22,100,90,.1);color:var(--brand-d)}
+
+  /* ---------- Hero ---------- */
+  .hero{
+    position:relative;overflow:hidden;
+    padding:clamp(2.6rem,6vw,5rem) 0 clamp(2.6rem,5vw,4rem);
+    background:
+      radial-gradient(60vw 42vw at 88% 8%,rgba(255,138,107,.16),transparent 70%),
+      radial-gradient(52vw 40vw at 6% 92%,rgba(22,100,90,.14),transparent 72%),
+      linear-gradient(165deg,#eaf3f1,#f5f8f7 55%,#fdf2ee);
+  }
+  .hero-grid{display:grid;gap:clamp(1.7rem,4vw,3.2rem);grid-template-columns:1fr;align-items:center}
+  .eyebrow{
+    display:inline-block;font-size:.76rem;font-weight:700;letter-spacing:.16em;
+    text-transform:uppercase;color:var(--brand);
+    background:rgba(22,100,90,.1);padding:.4rem .85rem;border-radius:999px;
+  }
+  .hero h1{
+    font-size:clamp(1.7rem,4.4vw,2.85rem);margin:.85rem 0 1rem;color:var(--brand-d);
+  }
+  .lead{font-size:1.02rem;color:var(--ink-2);max-width:35rem;margin:0}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin:1.6rem 0 0}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;
+    padding:.72rem 1.45rem;border-radius:999px;font-size:.94rem;font-weight:700;
+    border:1px solid transparent;cursor:pointer;
+    transition:transform .2s,box-shadow .2s,background .2s,border-color .2s;
+  }
+  .btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 22px rgba(22,100,90,.24)}
+  .btn-primary:hover{background:#11514a;transform:translateY(-2px);box-shadow:0 14px 28px rgba(22,100,90,.3);color:#fff}
+  .btn-ghost{background:#fff;color:var(--brand-d);border-color:var(--line)}
+  .btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px)}
+  .stats{
+    list-style:none;padding:0;margin:1.9rem 0 0;
+    display:grid;grid-template-columns:repeat(2,1fr);gap:.95rem;
+  }
+  .stats strong{display:block;font-size:1.32rem;color:var(--brand-d);letter-spacing:-.01em}
+  .stats span{font-size:.79rem;color:var(--ink-2)}
+  .hero-media img{
+    border-radius:24px;object-fit:cover;aspect-ratio:9/10;
+    box-shadow:0 26px 60px rgba(14,59,53,.2);
+  }
+
+  /* ---------- Sections ---------- */
+  .section{padding:clamp(2.7rem,6vw,4.4rem) 0}
+  .section-alt{background:#eef5f3}
+  .section-head{max-width:48rem}
+  .section-head h2{
+    font-size:clamp(1.48rem,3.1vw,2.05rem);color:var(--brand-d);margin:0 0 .6rem;
+  }
+  .section-head p{margin:0;color:var(--ink-2)}
+  .grid{display:grid;gap:1.2rem}
+
+  /* about */
+  .about-copy{margin-top:1.5rem;display:grid;gap:1.1rem;grid-template-columns:1fr}
+  .about-copy p{margin:0;color:var(--ink-2)}
+  .feature{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.35rem 1.25rem;transition:transform .25s,box-shadow .25s,border-color .25s;
+  }
+  .feature:hover{transform:translateY(-5px);box-shadow:0 16px 36px rgba(14,59,53,.1);border-color:#c4dcd7}
+  .feature h3{font-size:1.02rem;margin:0 0 .5rem;color:var(--brand-d)}
+  .feature p{margin:0;font-size:.91rem;color:var(--ink-2)}
+
+  /* works */
+  .tools{
+    display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between;align-items:center;
+    margin-top:1.6rem;
+  }
+  .tags{display:flex;flex-wrap:wrap;gap:.5rem}
+  .tag-btn{
+    border:1px solid var(--line);background:#fff;color:var(--ink-2);
+    padding:.44rem 1.02rem;border-radius:999px;font-size:.85rem;font-weight:600;
+    cursor:pointer;transition:.2s;
+  }
+  .tag-btn:hover{border-color:var(--brand);color:var(--brand)}
+  .tag-btn[aria-selected="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+  .search{display:flex;align-items:center;gap:.6rem;font-size:.84rem;color:var(--ink-2);font-weight:600}
+  .search input{
+    border:1px solid var(--line);border-radius:999px;padding:.55rem 1.05rem;
+    font-size:.9rem;min-width:12.5rem;background:#fff;font-family:inherit;color:var(--ink);
+    transition:border-color .2s,box-shadow .2s;
+  }
+  .search input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(22,100,90,.14)}
+  .works-grid{grid-template-columns:repeat(auto-fill,minmax(255px,1fr));margin-top:1.7rem}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    overflow:hidden;display:flex;flex-direction:column;
+    transition:transform .25s ease,box-shadow .25s ease,border-color .25s;
+  }
+  .card:hover{transform:translateY(-6px);box-shadow:0 20px 44px rgba(14,59,53,.13);border-color:#c4dcd7}
+  .card img{width:100%;aspect-ratio:16/10;object-fit:cover}
+  .card-body{padding:1.05rem 1.15rem 1.3rem}
+  .tag{
+    display:inline-block;font-size:.71rem;font-weight:700;color:#a3462a;
+    background:#ffece5;padding:.2rem .62rem;border-radius:999px;
+  }
+  .card h3{font-size:1.05rem;margin:.55rem 0 .45rem;color:var(--brand-d)}
+  .card p{margin:0 0 .5rem;font-size:.9rem;color:var(--ink-2)}
+  .meta{font-size:.78rem;color:#6b8a84;letter-spacing:.02em}
+  .empty{
+    margin:1.7rem 0 0;padding:1rem 1.2rem;border-radius:14px;
+    background:#fff;border:1px dashed #bfd6d1;color:var(--ink-2);font-size:.9rem;
+  }
+
+  /* process */
+  .process-grid{grid-template-columns:1fr;margin-top:1.75rem}
+  .step{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.35rem 1.2rem;transition:transform .25s,box-shadow .25s;
+  }
+  .step:hover{transform:translateY(-5px);box-shadow:0 16px 34px rgba(14,59,53,.1)}
+  .step .num{
+    width:2.15rem;height:2.15rem;display:grid;place-items:center;border-radius:50%;
+    background:linear-gradient(140deg,var(--brand),#0e3b35);color:#fff;
+    font-size:.88rem;font-weight:800;margin-bottom:.85rem;
+  }
+  .step h3{font-size:1rem;margin:0 0 .45rem;color:var(--brand-d)}
+  .step p{margin:0;font-size:.9rem;color:var(--ink-2)}
+
+  /* team */
+  .team-grid{grid-template-columns:1fr;margin-top:1.7rem}
+  .team-card{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.6rem 1.2rem;text-align:center;cursor:pointer;
+    transition:transform .25s,box-shadow .25s,border-color .25s;
+  }
+  .team-card:hover{transform:translateY(-5px);box-shadow:0 16px 36px rgba(14,59,53,.12);border-color:#c4dcd7}
+  .team-card img{width:88px;height:88px;border-radius:50%;object-fit:cover;margin:0 auto .9rem}
+  .team-card h3{font-size:1rem;margin:0 0 .2rem;color:var(--brand-d)}
+  .team-card .role{font-size:.79rem;font-weight:700;color:var(--brand);letter-spacing:.06em}
+  .team-card p{margin:.7rem 0 0;font-size:.87rem;color:var(--ink-2)}
+  .team-card .more{
+    display:inline-block;margin-top:.9rem;font-size:.78rem;font-weight:700;color:#a3462a;
+  }
+
+  /* notes */
+  .notes{display:grid;gap:1rem;margin-top:1.7rem}
+  .note{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.2rem 1.3rem;transition:border-color .25s,box-shadow .25s;
+  }
+  .note:hover{border-color:#c4dcd7;box-shadow:0 14px 32px rgba(14,59,53,.09)}
+  .note .meta{display:block;margin-bottom:.35rem}
+  .note h3{font-size:1.03rem;margin:.2rem 0 .45rem;color:var(--brand-d)}
+  .note p{margin:0;font-size:.91rem;color:var(--ink-2)}
+  .note-actions{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1rem}
+  .act{
+    border:1px solid var(--line);background:#fff;border-radius:999px;
+    padding:.36rem .95rem;font-size:.8rem;font-weight:600;color:var(--ink-2);
+    cursor:pointer;transition:.2s;font-family:inherit;
+  }
+  .act:hover{border-color:var(--brand);color:var(--brand)}
+  .act.liked{background:#ffece5;border-color:#ffb9a3;color:#a3462a}
+  .act.faved{background:#e6f2ef;border-color:#9fc9c1;color:var(--brand-d)}
+
+  /* faq */
+  .faq-list{display:grid;gap:.75rem;margin-top:1.7rem}
+  details{
+    background:#fff;border:1px solid var(--line);border-radius:14px;
+    padding:.95rem 1.15rem;transition:border-color .2s,box-shadow .2s;
+  }
+  details[open]{border-color:#9fc9c1;box-shadow:0 14px 30px rgba(14,59,53,.09)}
+  summary{
+    cursor:pointer;font-weight:700;color:var(--brand-d);font-size:.96rem;
+    list-style:none;display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  }
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+";font-size:1.25rem;color:var(--brand);transition:transform .2s;line-height:1}
+  details[open] summary::after{transform:rotate(45deg)}
+  details p{margin:.85rem 0 0;font-size:.92rem;color:var(--ink-2)}
+
+  /* footer */
+  .site-footer{background:var(--brand-d);color:#c8e0dc;padding:2.8rem 0 1.8rem;margin-top:2rem}
+  .footer-grid{display:grid;gap:2rem;grid-template-columns:1fr}
+  .site-footer h3{font-size:.95rem;color:#fff;margin:0 0 .8rem}
+  .site-footer p{margin:0 0 .8rem;font-size:.88rem;color:#b6d2cd}
+  .site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.5rem}
+  .site-footer a{color:#d5ece8;font-size:.88rem}
+  .site-footer a:hover{color:#fff;text-decoration:underline}
+  .copy-link{
+    border:1px solid rgba(255,255,255,.28);background:transparent;color:#e6f4f1;
+    border-radius:999px;padding:.42rem 1rem;font-size:.82rem;font-weight:600;
+    cursor:pointer;transition:.2s;font-family:inherit;
+  }
+  .copy-link:hover{background:rgba(255,255,255,.12)}
+  .footer-bottom{
+    border-top:1px solid rgba(255,255,255,.15);margin-top:2rem;padding-top:1.1rem;
+    display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;
+    font-size:.8rem;color:#9fc0ba;
+  }
+
+  /* modal */
+  .modal{
+    position:fixed;inset:0;z-index:120;display:none;
+    align-items:center;justify-content:center;padding:1.2rem;
+    background:rgba(9,29,25,.58);
+  }
+  .modal.open{display:flex}
+  .modal-panel{
+    background:#fff;border-radius:20px;width:100%;max-width:32rem;
+    padding:1.7rem 1.6rem;position:relative;
+    animation:pop .24s ease;
+  }
+  @keyframes pop{from{opacity:0;transform:translateY(14px) scale(.97)}to{opacity:1;transform:none}}
+  .modal-panel h3{font-size:1.15rem;margin:0 0 .15rem;color:var(--brand-d)}
+  .modal-panel .role{display:block;font-size:.79rem;font-weight:700;color:var(--brand);letter-spacing:.06em;margin-bottom:.9rem}
+  .modal-panel p{margin:0 0 .7rem;font-size:.92rem;color:var(--ink-2)}
+  .modal-close{
+    position:absolute;top:.7rem;right:.8rem;border:none;background:#f0f6f4;
+    width:2.1rem;height:2.1rem;border-radius:50%;font-size:1.05rem;color:var(--brand-d);
+    cursor:pointer;transition:.2s;
+  }
+  .modal-close:hover{background:#dfeeea}
+
+  /* toast */
+  .toast{
+    position:fixed;left:50%;bottom:1.5rem;transform:translate(-50%,1.2rem);
+    background:var(--brand-d);color:#fff;padding:.7rem 1.25rem;border-radius:999px;
+    font-size:.85rem;opacity:0;pointer-events:none;transition:.28s;z-index:150;
+    box-shadow:0 14px 30px rgba(9,29,25,.3);
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+
+  /* to top */
+  .to-top{
+    position:fixed;right:1.05rem;bottom:1.2rem;z-index:110;
+    width:2.9rem;height:2.9rem;border-radius:50%;border:none;
+    background:var(--brand);color:#fff;font-size:1rem;cursor:pointer;
+    box-shadow:0 12px 26px rgba(14,59,53,.28);
+    opacity:0;visibility:hidden;transition:.25s;
+  }
+  .to-top.show{opacity:1;visibility:visible}
+  .to-top:hover{background:#11514a;transform:translateY(-3px)}
+
+  /* ---------- Media Queries ---------- */
+  @media (min-width:600px){
+    .stats{grid-template-columns:repeat(4,1fr)}
+  }
+  @media (min-width:720px){
+    .team-grid{grid-template-columns:repeat(3,1fr)}
+    .process-grid{grid-template-columns:repeat(2,1fr)}
+    .about-copy{grid-template-columns:repeat(3,1fr)}
+  }
+  @media (min-width:820px){
+    .footer-grid{grid-template-columns:1.5fr 1fr 1fr}
+  }
+  @media (min-width:900px){
+    .hero-grid{grid-template-columns:1.06fr .94fr}
+  }
+  @media (min-width:1024px){
+    .process-grid{grid-template-columns:repeat(4,1fr)}
+    .works-grid{grid-template-columns:repeat(3,1fr)}
+  }
+  @media (max-width:880px){
+    .nav-toggle{display:inline-flex;align-items:center}
+    .main-nav{
+      display:none;position:absolute;top:100%;left:-1.25rem;right:-1.25rem;
+      flex-direction:column;align-items:stretch;gap:.25rem;
+      background:#fff;border-bottom:1px solid var(--line);
+      padding:.9rem 1.25rem 1.1rem;box-shadow:0 18px 34px rgba(14,59,53,.12);
+    }
+    .main-nav.open{display:flex}
+    .main-nav a{padding:.6rem .8rem;font-size:.95rem}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top">小萝抠浆自愈mv</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <a href="#about">关于我们</a>
+      <a href="#works">作品系列</a>
+      <a href="#craft">抠浆工艺</a>
+      <a href="#team">主创团队</a>
+      <a href="#notes">幕后手记</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <span class="eyebrow">治愈系原创动画 MV 工作室</span>
+        <h1>小萝抠浆自愈mv：把情绪揉进画面的治愈系影像</h1>
+        <p class="lead">手工抠浆 × 拼贴质感 × 原创配乐。我们不做热闹的片子，只做能陪你把一段情绪慢慢放下的短片，六分钟，刚好够一次深呼吸。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">浏览作品系列</a>
+          <a class="btn btn-ghost" href="#craft">了解抠浆工艺</a>
+        </div>
+        <ul class="stats">
+          <li><strong>128</strong><span>支原创短片</span></li>
+          <li><strong>3.6亿</strong><span>累计播放</span></li>
+          <li><strong>9 年</strong><span>持续创作</span></li>
+          <li><strong>24 位</strong><span>固定主创</span></li>
+        </ul>
+      </div>
+      <figure class="hero-media" style="margin:0">
+        <img src="https://picsum.photos/seed/pastefilm1/900/1000" width="900" height="1000" alt="小萝抠浆自愈mv 工作室里，浆绘师在玻璃板上刮出流动的浆料纹理">
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-head">
+        <h2>什么是抠浆自愈</h2>
+        <p>这不是一家传统意义上的影视公司，它更像一间开在居民楼顶层的小工坊：几张玻璃板、几罐自调浆料、一台逐帧相机，和一群相信「画面可以安慰人」的创作者。</p>
+      </div>
+      <div class="about-copy">
+        <p>「抠浆」是我们自创的影像手法——把色浆刮在玻璃板上，形成气泡、裂纹与流痕，再逐帧拍摄、与实拍影象抠像叠加，让情绪拥有了可以被触摸的质感。一支六分多钟的短片，往往要在同一块玻璃上重复两三百次刮动。</p>
+        <p>「自愈」则是创作与观看共同完成的最后一环。我们不给结局、不做转折、不强行拔高，只把镜头留给生活里那些容易被忽略的十分钟，让观众在缓慢的节奏里，把没说完的话悄悄说完。</p>
+        <p>九年来，小萝抠浆自愈mv 的投稿信箱收到了两万多封来信。它们被剪成一句话的情绪线索，藏进每一支作品的底色里——这也是我们的短片总让人觉得「好像在说我自己」的原因。</p>
+      </div>
+      <div class="grid" style="grid-template-columns:1fr;margin-top:1.3rem">
+        <div class="feature">
+          <h3>抠浆质感</h3>
+          <p>浆料在玻璃板上留下的气泡与裂纹被逐帧保留，成为画面里最像呼吸的部分，也是平面动画很难复制的层次。</p>
+        </div>
+        <div class="feature">
+          <h3>自愈叙事</h3>
+          <p>不解释结局，不制造转折。我们把镜头留给通勤的末班车、被风吹起的窗帘、放学后空掉的操场。</p>
+        </div>
+        <div class="feature">
+          <h3>轻声配乐</h3>
+          <p>以环境声为底，钢琴与磁带人声留白，整体音量克制在不打断思考的范围，适合深夜单独佩戴耳机观看。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="works">
+    <div class="container">
+      <div class="section-head">
+        <h2>作品系列</h2>
+        <p>按主题标签筛选，或直接输入关键词查找。每一支短片都保留了完整的抠浆原片质感，时长控制在十分钟以内。</p>
+      </div>
+
+      <div class="tools">
+        <div class="tags" role="tablist" aria-label="作品标签筛选">
+          <button class="tag-btn" role="tab" data-filter="all" aria-selected="true">全部</button>
+          <button class="tag-btn" role="tab" data-filter="疗愈" aria-selected="false">情绪疗愈</button>
+          <button class="tag-btn" role="tab" data-filter="夜晚" aria-selected="false">都市夜晚</button>
+          <button class="tag-btn" role="tab" data-filter="青春" aria-selected="false">校园青春</button>
+          <button class="tag-btn" role="tab" data-filter="节气" aria-selected="false">自然节气</button>
+          <button class="tag-btn" role="tab" data-filter="花絮" aria-selected="false">幕后花絮</button>
+        </div>
+        <label class="search">搜索作品
+          <input type="search" id="workSearch" placeholder="试试输入「雨」或「夜晚」">
+        </label>
+      </div>
+
+      <div class="grid works-grid" id="worksGrid">
+        <article class="card work" data-tags="疗愈">
+          <img src="https://picsum.photos/seed/pastefilm2/720/450" width="720" height="450" alt="短片《八月浆窗帘》中，被风掀起的窗帘与浆料纹理叠在一起">
+          <div class="card-body">
+            <span class="tag">情绪疗愈</span>
+            <h3>《八月浆窗帘》</h3>
+            <p>夏天傍晚的窗帘被风掀起，浆面纹理替阳光留下慢半拍的影子，一支关于迟到告别的短片。</p>
+            <p class="meta">时长 6 分 12 秒 · 2026 春</p>
+          </div>
+        </article>
+
+        <article class="card work" data-tags="夜晚 疗愈">
+          <img src="https://picsum.photos/seed/pastefilm3/720/450" width="720" height="450" alt="短片《末班地铁的云》里，冷白车厢灯与窗外云层交替出现">
+          <div class="card-body">
+            <span class="tag">都市夜晚</span>
+            <h3>《末班地铁的云》</h3>
+            <p>车厢灯管的冷白与窗外云层交替出现，把加班后的疲惫稀释成一段四分钟的下行线。</p>
+            <p class="meta">时长 4 分 40 秒 · 2026 夏</p>
+          </div>
+        </article>
+
+        <article class="card work" data-tags="青春">
+          <img src="https://picsum.photos/seed/pastefilm4/720/450" width="720" height="450" alt="短片《白噪音操场》的镜头中，放学后的空操场与跑道上延伸的白线">
+          <div class="card-body">
+            <span class="tag">校园青春</span>
+            <h3>《白噪音操场》</h3>
+            <p>放学后的空操场，风声与远处广播叠成白噪音，跑道线条像还没说完的心事。</p>
+            <p class="meta">时长 5 分 05 秒 · 2026 夏</p>
+          </div>
+        </article>
+
+        <article class="card work" data-tags="节气">
+          <img src="https://picsum.photos/seed/pastefilm5/720/450" width="720" height="450" alt="短片《春分手帖》里，晨光被浆料纹理分成明暗两半的阳台">
+          <div class="card-body">
+            <span class="tag">自然节气</span>
+            <h3>《春分手帖》</h3>
+            <p>春分那天的光被浆料分成两半，一半留给早餐，一半留给阳台上的晾衣绳。</p>
+            <p class="meta">时长 7 分 20 秒 · 2026 春</p>
+          </div>
+        </article>
+
+        <article class="card work" data-tags="疗愈 夜晚">
+          <img src="https://picsum.photos/seed/pastefilm6/720/450" width="720" height="450" alt="短片《玻璃板上的雨》中，水痕与浆料在玻璃表面反复互相覆盖">
+          <div class="card-body">
+            <span class="tag">情绪疗愈</span>
+            <h3>《玻璃板上的雨》</h3>
+            <p>雨天的玻璃被反复刮擦，水痕与浆料互相覆盖，最适合在失眠的夜里安静地放一遍。</p>
+            <p class="meta">时长 3 分 55 秒 · 2026 秋</p>
+          </div>
+        </article>
+
+        <article class="card work" data-tags="花絮">
+          <img src="https://picsum.photos/seed/pastefilm7/720/450" width="720" height="450" alt="幕后短片《抠浆第一课》中，新手在玻璃板前调浆与逐帧拍摄的过程">
+          <div class="card-body">
+            <span class="tag">幕后花絮</span>
+            <h3>《抠浆第一课》</h3>
+            <p>从调浆到逐帧拍摄的完整记录，第一次接触浆料的人，手上的犹豫也被镜头留了下来。</p>
+            <p class="meta">时长 8 分 30 秒 · 2026 秋</p>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty" id="worksEmpty" hidden>没有匹配的作品，换一个关键词或切换标签试试。</p>
+    </div>
+  </section>
+
+  <section class="section" id="craft">
+    <div class="container">
+      <div class="section-head">
+        <h2>一支自愈 MV 的四道工序</h2>
+        <p>从一封观众来信，到一支可以反复观看的成片，平均需要 42 天。以下是我们的固定流程，也是工作坊的课程大纲。</p>
+      </div>
+      <div class="grid process-grid">
+        <div class="step">
+          <div class="num">1</div>
+          <h3>情绪采集</h3>
+          <p>开拍前整理观众来信里的真实片段，压缩成一句话的情绪线索，作为整支片子的底色与剪辑依据。</p>
+        </div>
+        <div class="step">
+          <div class="num">2</div>
+          <h3>浆料刮绘</h3>
+          <p>在 60×90 厘米的玻璃板上刮浆，控制湿度与下笔速度，让纹理在自然干燥中定型，一帧常需重复十几次。</p>
+        </div>
+        <div class="step">
+          <div class="num">3</div>
+          <h3>逐帧抠像</h3>
+          <p>以低帧率拍摄浆面变化，再与实拍人物抠像叠加，让背景像呼吸一样缓慢起伏，画面因此有了体温。</p>
+        </div>
+        <div class="step">
+          <div class="num">4</div>
+          <h3>配乐混音</h3>
+          <p>保留房间底噪，把钢琴、磁带人声与环境采样校准到同一呼吸节奏，整体响度压到不打扰思考的范围。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="team">
+    <div class="container">
+      <div class="section-head">
+        <h2>主创团队</h2>
+        <p>工坊里固定坐班的 24 位创作者，负责从浆料到成片的全部环节。点击任意一张卡片，可以查看完整的作者信息。</p>
+      </div>
+      <div class="grid team-grid">
+        <article class="team-card" tabindex="0" role="button"
+          data-name="萝白" data-role="艺术总监 / 导演"
+          data-bio="入行第十一年，负责把模糊的感觉翻译成可以被看见的颜色。她坚持每支片子的第一帧必须手工完成，理由是「机器的第一帧太干净，不像人的情绪」。" data-works="《八月浆窗帘》《春分手帖》《雪线以内的房间》">
+          <img src="https://picsum.photos/seed/pastefilm8/200/200" width="200" height="200" alt="主创萝白的工作肖像，艺术总监">
+          <h3>萝白</h3>
+          <span class="role">艺术总监 / 导演</span>
+          <p>负责把模糊的感觉翻译成可以被看见的颜色。</p>
+          <span class="more">查看作者信息 →</span>
+        </article>
+
+        <article class="team-card" tabindex="0" role="button"
+          data-name="阿浆" data-role="浆绘师 / 工艺负责人"
+          data-bio="从第一批玻璃板用到现在，手上留着十几道旧疤。他负责浆料配方与刮绘工艺，也带完了全部十二期工作坊的新人班。" data-works="《玻璃板上的雨》《抠浆第一课》">
+          <img src="https://picsum.photos/seed/pastefilm9/200/200" width="200" height="200" alt="主创阿浆的工作肖像，浆绘师">
+          <h3>阿浆</h3>
+          <span class="role">浆绘师 / 工艺负责人</span>
+          <p>玻璃板上的每一次刮动，都不允许重来。</p>
+          <span class="more">查看作者信息 →</span>
+        </article>
+
+        <article class="team-card" tabindex="0" role="button"
+          data-name="沐一" data-role="音乐制作 / 混音"
+          data-bio="偏爱磁带与房间底噪，录音时习惯把窗留一条缝。他相信好配乐不抢戏，只负责让画面站稳，让观众忘了自己正在看一支 MV。" data-works="《末班地铁的云》《白噪音操场》">
+          <img src="https://picsum.photos/seed/pastefilm10/200/200" width="200" height="200" alt="主创沐一的工作肖像，音乐制作人">
+          <h3>沐一</h3>
+          <span class="role">音乐制作 / 混音</span>
+          <p>好配乐不抢戏，它只是让画面站稳。</p>
+          <span class="more">查看作者信息 →</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="notes">
+    <div class="container">
+      <div class="section-head">
+        <h2>工作室手记</h2>
+        <p>拍摄进度、工作坊通知与创作复盘。手记里的每一张照片，都拍自工坊那张用了九年的工作台。</p>
+      </div>
+      <div class="notes">
+        <article class="note">
+          <span class="meta">2026-12-18 · 作者 萝白</span>
+          <h3>冬季系列第三支《雪线以内的房间》开拍</h3>
+          <p>故事发生在暖气坏掉的第七天。玻璃板上我们先刮了一层加盐的白色浆料，让它干出霜的纹路——这是今年唯一一支完全不用实拍外景的作品。</p>
+          <div class="note-actions">
+            <button class="act act-like" data-count="86" aria-pressed="false">赞 <span class="n">86</span></button>
+            <button class="act act-fav" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="note">
+          <span class="meta">2026-12-05 · 作者 阿浆</span>
+          <h3>第 12 期抠浆自愈工作坊开放报名</h3>
+          <p>限额 20 人，为期两天，需自带一条不打算再穿的旧围巾用于刮浆练习。课程包含调浆配比、玻璃板处理与一次完整的逐帧实操，结束后作品可直接带走。</p>
+          <div class="note-actions">
+            <button class="act act-like" data-count="54" aria-pressed="false">赞 <span class="n">54</span></button>
+            <button class="act act-fav" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="note">
+          <span class="meta">2026-11-21 · 作者 沐一</span>
+          <h3>播放量越过 3.6 亿的那天，我们重做了片尾字幕</h3>
+          <p>旧字幕太小，很多观众看不清投稿信箱。新版把信箱放在最后一帧的浆料纹理上，让它慢慢显影出来，也顺手补上了环境声的署名。</p>
+          <div class="note-actions">
+            <button class="act act-like" data-count="132" aria-pressed="false">赞 <span class="n">132</span></button>
+            <button class="act act-fav" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="note">
+          <span class="meta">2026-11-02 · 作者 萝白</span>
+          <h3>记录：一支六分钟 MV 的七天自愈日记</h3>
+          <p>从废稿到成片，我们保留了全部十七版剪辑。第七天傍晚确定最终版时，工坊里没人说话，只有浆料在玻璃板上收缩的声音。</p>
+          <div class="note-actions">
+            <button class="act act-like" data-count="97" aria-pressed="false">赞 <span class="n">97</span></button>
+            <button class="act act-fav" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="faq">
+    <div class="container">
+      <div class="section-head">
+        <h2>常见问题</h2>
+        <p>关于工艺、课程、授权与观看方式，这里先回答最常被问到的几个。</p>
+      </div>
+      <div class="faq-list">
+        <details>
+          <summary>抠浆自愈到底是什么？和普通动画有区别吗？</summary>
+          <p>它是工艺与叙事合在一起的创作方式。普通动画以矢量或三维建模为主，画面干净且可控；抠浆自愈mv 的每一帧都来自真实浆料在玻璃板上的物理痕迹，包含气泡、裂纹与不可复制的流痕，因此画面天然带着「不完美」，也更接近真实情绪的样子。</p>
+        </details>
+        <details>
+          <summary>完全没有美术基础，能报名工作坊吗？</summary>
+          <p>可以。十二期课程里有一半学员从未接触过绘画。第一天的内容只有三件事：调浆、处理玻璃板、把浆刮匀；第二天才进入逐帧拍摄。我们更看重你愿意在玻璃板前安静坐两小时，而不是手上功夫。</p>
+        </details>
+        <details>
+          <summary>作品可以申请商用授权吗？</summary>
+          <p>可以。个人非商业使用无需授权，只需保留片尾署名；品牌、活动与线下放映请通过页脚的联系方式提交申请，说明使用场景与期限，我们通常在三个工作日内回复。</p>
+        </details>
+        <details>
+          <summary>多久更新一支新的短片？</summary>
+          <p>固定节奏是每月一支，每季度会额外放出 6 至 10 支短版本。冬季系列因为干燥时间更长，偶尔会顺延一周，进度都会写在工作室手记里。</p>
+        </details>
+        <details>
+          <summary>在哪里能看到完整版？</summary>
+          <p>各平台的合集里均有完整版与幕后花絮。想要更清晰的版本，可以在页脚复制本页链接后联系我们，说明你感兴趣的片名，我们会发送播放清单。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>小萝抠浆自愈mv</h3>
+        <p>手工抠浆 · 治愈系动画 MV · 情绪疗愈短片。九年间完成 128 支原创短片，累计播放 3.6 亿次，持续用最慢的方式记录最轻的情绪。</p>
+        <button class="copy-link" id="copyLink">复制本页链接</button>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">关于我们</a></li>
+          <li><a href="#works">作品系列</a></li>
+          <li><a href="#craft">抠浆工艺</a></li>
+          <li><a href="#team">主创团队</a></li>
+          <li><a href="#notes">工作室手记</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>合作与投稿</h3>
+        <ul>
+          <li><a href="#notes">投稿信箱：story@xiaoluo-studio.cn</a></li>
+          <li><a href="#notes">工作坊报名：class@xiaoluo-studio.cn</a></li>
+          <li><a href="#faq">商用授权说明</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 小萝抠浆自愈mv 工作室 · 保留所有权利</span>
+      <span>治愈系动画MV制作 · 情绪疗愈短片 · 手工抠浆拼贴</span>
+    </div>
+  </div>
+</footer>
+
+<div class="modal" id="teamModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-panel">
+    <button class="modal-close" id="modalClose" aria-label="关闭弹窗">×</button>
+    <div id="modalBody"></div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"Brand",
+      "name":"小萝抠浆自愈mv",
+      "description":"专注治愈系动画MV与情绪疗愈短片创作的手工影像工坊，以抠浆拼贴工艺与轻柔配乐记录日常情绪。",
+      "logo":"https://picsum.photos/seed/pastefilm1/900/1000"
+    },
+    {
+      "@type":"WebSite",
+      "name":"小萝抠浆自愈mv",
+      "inLanguage":"zh-CN",
+      "description":"小萝抠浆自愈mv 官方站点，提供作品系列、抠浆工艺解析、主创团队与工作坊信息。"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {
+          "@type":"Question",
+          "name":"抠浆自愈到底是什么？和普通动画有区别吗？",
+          "acceptedAnswer":{"@type":"Answer","text":"抠浆自愈是工艺与叙事结合的创作方式，每一帧都来自真实浆料在玻璃板上的物理痕迹，包含气泡、裂纹与不可复制的流痕。"}
+        },
+        {
+          "@type":"Question",
+          "name":"完全没有美术基础，能报名工作坊吗？",
+          "acceptedAnswer":{"@type":"Answer","text":"可以。课程一半学员没有绘画基础，第一天只需掌握调浆、处理玻璃板与刮匀浆料三件事。"}
+        },
+        {
+          "@type":"Question",
+          "name":"多久更新一支新的短片？",
+          "acceptedAnswer":{"@type":"Answer","text":"固定节奏为每月一支，每季度额外放出六至十支短版本，冬季系列因干燥时间更长偶尔顺延一周。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  function closeNav(){
+    mainNav.classList.remove('open');
+    navToggle.setAttribute('aria-expanded','false');
+    navToggle.textContent = '菜单';
+  }
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '收起' : '菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){ closeNav(); }
+  });
+  window.addEventListener('resize', function(){
+    if(window.innerWidth > 880){ closeNav(); }
+  });
+
+  /* ---------- 作品标签筛选 + 搜索过滤 ---------- */
+  var tagBtns = Array.prototype.slice.call(document.querySelectorAll('.tag-btn'));
+  var works = Array.prototype.slice.call(document.querySelectorAll('.work'));
+  var searchInput = document.getElementById('workSearch');
+  var emptyTip = document.getElementById('worksEmpty');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    works.forEach(function(item){
+      var tags = item.getAttribute('data-tags') || '';
+      var title = item.querySelector('h3').textContent.toLowerCase();
+      var desc = item.querySelector('p').textContent.toLowerCase();
+      var okTag = (activeTag === 'all') || (tags.indexOf(activeTag) > -1);
+      var okQuery = (!q) || (title.indexOf(q) > -1) || (desc.indexOf(q) > -1);
+      var visible = okTag && okQuery;
+      item.style.display = visible ? '' : 'none';
+      if(visible){ shown++; }
+    });
+    emptyTip.hidden = shown > 0;
+  }
+
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tagBtns.forEach(function(b){ b.setAttribute('aria-selected','false'); });
+      btn.setAttribute('aria-selected','true');
+      activeTag = btn.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  searchInput.addEventListener('input', applyFilter);
+
+  /* ---------- 点赞与收藏状态切换 ---------- */
+  document.querySelectorAll('.act-like').forEach(function(btn){
+    var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+    var numEl = btn.querySelector('.n');
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      var current = liked ? base + 1 : base;
+      numEl.textContent = current;
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    });
+  });
+
+  document.querySelectorAll('.act-fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var faved = btn.classList.toggle('faved');
+      btn.textContent = faved ? '已收藏' : '收藏';
+      btn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+    });
+  });
+
+  /* ---------- 主创作者信息弹窗 ---------- */
+  var modal = document.getElementById('teamModal');
+  var modalBody = document.getElementById('modalBody');
+  var modalClose = document.getElementById('modalClose');
+  var lastFocus = null;
+
+  function openModal(card){
+    lastFocus = card;
+    var name = card.getAttribute('data-name') || '';
+    var role = card.getAttribute('data-role') || '';
+    var bio = card.getAttribute('data-bio') || '';
+    var hisWorks = card.getAttribute('data-works') || '';
+    modalBody.innerHTML =
+      '<h3 id="modalTitle">' + name + '</h3>' +
+      '<span class="role">' + role + '</span>' +
+      '<p>' + bio + '</p>' +
+      '<p class="meta">代表作品：' + hisWorks + '</p>';
+    modal.classList.add('open');
+    modalClose.focus();
+  }
+
+  function closeModal(){
+    modal.classList.remove('open');
+    if(lastFocus){ lastFocus.focus(); }
+  }
+
+  document.querySelectorAll('.team-card').forEach(function(card){
+    card.addEventListener('click', function(){ openModal(card); });
+    card.addEventListener('keydown', function(e){
+      if(e.key === 'Enter' || e.key === ' '){
+        e.preventDefault();
+        openModal(card);
+      }
+    });
+  });
+
+  modalClose.addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){
+    if(e.target === modal){ closeModal(); }
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('open')){ closeModal(); }
+  });
+
+  /* ---------- Toast 提示 ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    if(toastTimer){ clearTimeout(toastTimer); }
+    toastTimer = setTimeout(function(){
+      toast.classList.remove('show');
+    }, 2200);
+  }
+
+  /* ---------- 复制本页链接 ---------- */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('页面链接已复制到剪贴板'); }
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.setAttribute('readonly','');
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try{
+        document.execCommand('copy');
+        done();
+      }catch(err){
+        showToast('复制失败，请手动复制地址栏链接');
+      }
+      document.body.removeChild(ta);
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done, fallback);
+    }else{
+      fallback();
+    }
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){
+      toTop.classList.add('show');
+    }else{
+      toTop.classList.remove('show');
+    }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+</body>
+</html>
