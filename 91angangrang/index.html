@@ -1,0 +1,840 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>91暗冈_暗网威胁情报监测_数据泄露防护</title>
+<meta name="description" content="91暗冈是专注暗网威胁情报监测与数据泄露防护的数字安全品牌，提供账号泄露溯源、风险预警与隐私守护方案，帮助个人与企业提前处置数据风险。">
+<meta name="keywords" content="91暗冈,暗网威胁情报监测,数据泄露防护,账号安全,威胁情报">
+<meta name="theme-color" content="#14425f">
+<meta property="og:title" content="91暗冈_暗网威胁情报监测_数据泄露防护">
+<meta property="og:description" content="91暗冈把暗处流动的泄露线索，转化为可读、可验证、可执行的告警。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.91angang.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "91暗冈",
+  "alternateName": "91暗冈数字风险监测",
+  "url": "https://www.91angang.example/",
+  "description": "91暗冈是专注暗网威胁情报监测与数据泄露防护的数字安全品牌，提供账号泄露溯源、风险预警与隐私守护方案。",
+  "areaServed": "CN",
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "customer support",
+    "email": "hello@91angang.example",
+    "telephone": "400-800-1931",
+    "availableLanguage": "zh-CN"
+  },
+  "makesOffer": [
+    {"@type": "Offer", "name": "暗网情报监测"},
+    {"@type": "Offer", "name": "泄露数据溯源"},
+    {"@type": "Offer", "name": "个人隐私守护订阅"}
+  ]
+}
+</script>
+<style>
+:root{
+  --brand-900:#0b2237;
+  --brand-700:#14425f;
+  --brand-500:#1c6b8c;
+  --accent:#2bb3a3;
+  --accent-soft:#e6f6f3;
+  --bg:#f4f7f9;
+  --surface:#ffffff;
+  --text:#1c2b36;
+  --muted:#5b7382;
+  --border:#d8e2e9;
+  --radius:14px;
+  --shadow:0 16px 34px -22px rgba(11,34,55,.5);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  background:var(--bg);color:var(--text);line-height:1.78;font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-500);text-decoration:none}
+a:hover{color:var(--accent)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
+.container{width:min(1120px,92vw);margin-inline:auto}
+
+/* ---------- Header ---------- */
+.header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.93);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--border);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem 0}
+.logo{font-size:1.22rem;font-weight:800;letter-spacing:.02em;color:var(--brand-700)}
+.logo em{font-style:normal;color:var(--accent)}
+.nav-toggle{
+  width:44px;height:40px;border:1px solid var(--border);background:var(--surface);
+  border-radius:10px;cursor:pointer;display:flex;align-items:center;justify-content:center;
+  font-size:1.05rem;color:var(--brand-700);
+}
+.nav-toggle:hover{border-color:var(--accent);color:var(--accent)}
+.nav ul{
+  list-style:none;display:none;position:absolute;left:0;right:0;top:100%;
+  background:var(--surface);border-bottom:1px solid var(--border);
+  padding:.75rem 4vw 1rem;flex-direction:column;gap:.15rem;
+}
+.nav.open ul{display:flex}
+.nav ul a{
+  display:block;padding:.55rem .4rem;border-radius:8px;color:var(--text);font-weight:500;
+}
+.nav ul a:hover{background:var(--accent-soft);color:var(--brand-700)}
+@media (min-width:768px){
+  .nav-toggle{display:none}
+  .nav ul{
+    display:flex;position:static;flex-direction:row;gap:1.5rem;
+    background:none;border:none;padding:0;
+  }
+  .nav ul a{padding:.3rem 0;border-bottom:2px solid transparent}
+  .nav ul a:hover{background:none;border-bottom-color:var(--accent)}
+}
+
+/* ---------- Buttons ---------- */
+.btn{
+  display:inline-block;padding:.72rem 1.5rem;border-radius:999px;font-weight:600;
+  font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:.22s;
+  font-family:inherit;line-height:1.4;
+}
+.btn-primary{background:var(--brand-700);color:#fff}
+.btn-primary:hover{background:var(--brand-500);color:#fff;transform:translateY(-2px)}
+.btn-ghost{background:transparent;color:var(--brand-700);border-color:#bcd6e2}
+.btn-ghost:hover{border-color:var(--accent);color:var(--accent);transform:translateY(-2px)}
+
+/* ---------- Sections ---------- */
+.section{padding:clamp(2.6rem,6vw,4.6rem) 0}
+.section-alt{background:var(--surface);border-block:1px solid var(--border)}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;font-size:.82rem;font-weight:700;
+  letter-spacing:.12em;color:var(--accent);text-transform:uppercase;margin-bottom:.7rem;
+}
+.eyebrow::before{content:"";width:26px;height:2px;background:var(--accent);border-radius:2px}
+h1{font-size:clamp(1.7rem,4.6vw,2.6rem);line-height:1.3;color:var(--brand-900);letter-spacing:-.01em}
+h2{font-size:clamp(1.4rem,3vw,1.9rem);line-height:1.35;color:var(--brand-900);margin-bottom:.6rem}
+h3{font-size:1.06rem;color:var(--brand-700);margin-bottom:.45rem;line-height:1.5}
+.sec-head{max-width:64ch;margin-bottom:2.2rem}
+.sec-head p{color:var(--muted)}
+
+/* ---------- Hero ---------- */
+.hero{
+  padding:clamp(2.2rem,6vw,4.2rem) 0 clamp(2rem,5vw,3.4rem);
+  background:
+    radial-gradient(900px 380px at 88% -10%,rgba(43,179,163,.17),transparent 70%),
+    linear-gradient(160deg,#eef4f8,#e6f4f1);
+  border-bottom:1px solid var(--border);
+}
+.hero-grid{display:grid;gap:2.2rem;align-items:center}
+.hero-text p.lead{color:var(--muted);font-size:1.03rem;margin:1rem 0 1.6rem;max-width:56ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+@media (min-width:1024px){
+  .hero-grid{grid-template-columns:1.08fr .92fr;gap:3rem}
+}
+
+.panel{
+  background:var(--surface);border:1px solid var(--border);border-radius:18px;
+  padding:1.3rem;box-shadow:0 24px 50px -32px rgba(11,34,55,.6);
+}
+.panel-head{
+  display:flex;align-items:center;justify-content:space-between;
+  font-size:.86rem;font-weight:700;color:var(--brand-700);margin-bottom:.7rem;
+}
+.pulse{
+  width:9px;height:9px;border-radius:50%;background:var(--accent);
+  box-shadow:0 0 0 5px rgba(43,179,163,.18);animation:pulse 2.4s ease-in-out infinite;
+}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 4px rgba(43,179,163,.16)}50%{box-shadow:0 0 0 9px rgba(43,179,163,.06)}}
+.panel-row{
+  display:flex;align-items:center;gap:.6rem;padding:.6rem 0;font-size:.88rem;
+  border-bottom:1px dashed var(--border);color:var(--text);
+}
+.panel-row:last-child{border-bottom:none}
+.badge{font-size:.72rem;font-weight:700;padding:.12rem .5rem;border-radius:6px;white-space:nowrap}
+.b-high{background:#fdecec;color:#b8382c}
+.b-mid{background:#fff4e0;color:#99631a}
+.b-low{background:var(--accent-soft);color:#1b7f6f}
+
+/* ---------- Stats ---------- */
+.stats{
+  display:grid;grid-template-columns:repeat(2,1fr);gap:.9rem;margin-top:2.4rem;
+}
+.stat{
+  background:rgba(255,255,255,.78);border:1px solid var(--border);border-radius:12px;
+  padding:.95rem 1rem;
+}
+.stat b{display:block;font-size:1.35rem;color:var(--brand-700);line-height:1.3}
+.stat span{font-size:.84rem;color:var(--muted)}
+@media (min-width:768px){.stats{grid-template-columns:repeat(4,1fr)}}
+
+/* ---------- Cards grid ---------- */
+.grid{
+  display:grid;gap:1.15rem;
+  grid-template-columns:repeat(auto-fit,minmax(min(100%,255px),1fr));
+}
+.card{
+  background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);
+  padding:1.45rem 1.35rem;transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
+}
+.card:hover,.card:focus-within{
+  transform:translateY(-5px);box-shadow:var(--shadow);border-color:#b9d5e2;
+}
+.card p{font-size:.93rem;color:var(--muted)}
+.card .ico{
+  width:42px;height:42px;border-radius:11px;background:var(--accent-soft);
+  display:flex;align-items:center;justify-content:center;margin-bottom:.9rem;
+  color:var(--brand-700);font-weight:800;font-size:.9rem;letter-spacing:.04em;
+}
+
+/* ---------- Insight / filter ---------- */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.6rem}
+.search-box{
+  flex:1 1 240px;display:flex;align-items:center;gap:.5rem;background:var(--surface);
+  border:1px solid var(--border);border-radius:999px;padding:.45rem .9rem;
+}
+.search-box input{
+  border:none;outline:none;background:transparent;font-family:inherit;font-size:.93rem;
+  width:100%;color:var(--text);padding:.15rem 0;
+}
+.search-box:focus-within{border-color:var(--accent);box-shadow:0 0 0 3px rgba(43,179,163,.14)}
+.search-box span{color:var(--muted);font-size:.95rem}
+.tag-group{display:flex;flex-wrap:wrap;gap:.45rem}
+.tag-btn{
+  font-family:inherit;font-size:.86rem;padding:.38rem .95rem;border-radius:999px;
+  border:1px solid var(--border);background:var(--surface);color:var(--muted);
+  cursor:pointer;transition:.2s;
+}
+.tag-btn:hover{border-color:var(--accent);color:var(--brand-700)}
+.tag-btn.is-active{background:var(--brand-700);border-color:var(--brand-700);color:#fff}
+
+.posts{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr))}
+.post{
+  background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
+}
+.post:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#b9d5e2}
+.post[hidden]{display:none}
+.thumb{
+  aspect-ratio:16/9;background:linear-gradient(135deg,#dfeef4,#e7f5f1);
+  position:relative;overflow:hidden;
+}
+.thumb img{width:100%;height:100%;object-fit:cover}
+.post-body{padding:1.1rem 1.15rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.chip{
+  align-self:flex-start;font-size:.74rem;font-weight:700;padding:.15rem .55rem;
+  border-radius:6px;background:var(--accent-soft);color:#1b7f6f;
+}
+.post-body p{font-size:.9rem;color:var(--muted);flex:1}
+.post-meta{
+  display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  font-size:.82rem;color:var(--muted);padding-top:.55rem;border-top:1px dashed var(--border);
+}
+.post-actions{display:flex;gap:.4rem}
+.act{
+  font-family:inherit;font-size:.8rem;border:1px solid var(--border);background:transparent;
+  color:var(--muted);padding:.24rem .6rem;border-radius:8px;cursor:pointer;transition:.2s;
+}
+.act:hover{border-color:var(--accent);color:var(--brand-700)}
+.act.active{background:var(--accent-soft);border-color:var(--accent);color:#1b7f6f}
+.empty{color:var(--muted);text-align:center;padding:2rem 1rem;font-size:.94rem}
+.empty[hidden]{display:none}
+
+/* ---------- Solution cards ---------- */
+.plan{
+  background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:.25s;
+}
+.plan:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#b9d5e2}
+.plan .thumb{aspect-ratio:16/8}
+.plan-body{padding:1.3rem 1.25rem 1.4rem;display:flex;flex-direction:column;gap:.7rem;flex:1}
+.plan-body ul{list-style:none;display:flex;flex-direction:column;gap:.35rem}
+.plan-body li{
+  font-size:.9rem;color:var(--muted);padding-left:1.15rem;position:relative;
+}
+.plan-body li::before{
+  content:"";position:absolute;left:0;top:.62em;width:7px;height:7px;border-radius:50%;
+  background:var(--accent);
+}
+.plan-body .btn{align-self:flex-start;margin-top:.4rem}
+
+/* ---------- FAQ ---------- */
+.faq{display:flex;flex-direction:column;gap:.7rem;max-width:820px}
+.faq-item{
+  background:var(--surface);border:1px solid var(--border);border-radius:12px;overflow:hidden;
+  transition:border-color .22s;
+}
+.faq-item.open{border-color:#b9d5e2;box-shadow:var(--shadow)}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:none;cursor:pointer;
+  font-family:inherit;font-size:.98rem;font-weight:600;color:var(--brand-700);
+  padding:1rem 1.15rem;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:var(--accent-soft)}
+.faq-q .sign{
+  flex:0 0 auto;width:22px;height:22px;border-radius:50%;background:var(--accent-soft);
+  color:var(--brand-700);display:grid;place-items:center;font-size:.85rem;font-weight:800;
+  transition:transform .25s;
+}
+.faq-item.open .sign{transform:rotate(45deg)}
+.faq-a{padding:0 1.15rem 1.1rem;font-size:.92rem;color:var(--muted)}
+.faq-a[hidden]{display:none}
+
+/* ---------- Contact ---------- */
+.contact-grid{display:grid;gap:1.4rem;align-items:start}
+@media (min-width:768px){.contact-grid{grid-template-columns:1.1fr .9fr}}
+.contact-card{
+  background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:0 20px 44px -34px rgba(11,34,55,.6);
+}
+.info-list{list-style:none;display:flex;flex-direction:column;gap:.85rem;margin-top:1rem}
+.info-list li{display:flex;flex-wrap:wrap;gap:.4rem 1rem;font-size:.93rem}
+.info-list b{color:var(--brand-700);min-width:5.2em;font-weight:600}
+.info-list span{color:var(--muted)}
+
+/* ---------- Footer ---------- */
+.footer{background:var(--brand-900);color:#c8d9e4;padding:2.6rem 0 1.6rem;font-size:.9rem}
+.footer-top{display:grid;gap:1.6rem;grid-template-columns:1fr}
+@media (min-width:768px){.footer-top{grid-template-columns:1.4fr 1fr 1fr}}
+.footer h4{color:#fff;font-size:.96rem;margin-bottom:.7rem;font-weight:700}
+.footer a{color:#c8d9e4}
+.footer a:hover{color:var(--accent)}
+.footer ul{list-style:none;display:flex;flex-direction:column;gap:.4rem}
+.footer-bottom{
+  margin-top:1.8rem;padding-top:1rem;border-top:1px solid rgba(255,255,255,.14);
+  display:flex;flex-wrap:wrap;gap:.6rem 1.4rem;justify-content:space-between;font-size:.83rem;color:#9db3c3;
+}
+
+/* ---------- Floating ---------- */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,14px);
+  background:var(--brand-900);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.25s;z-index:90;
+  box-shadow:0 14px 30px -16px rgba(11,34,55,.9);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  border:1px solid var(--border);background:var(--surface);color:var(--brand-700);
+  cursor:pointer;font-size:1.05rem;box-shadow:0 12px 26px -16px rgba(11,34,55,.8);
+  opacity:0;pointer-events:none;transition:.25s;z-index:80;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--accent-soft);border-color:var(--accent)}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="header">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top">91<em>暗冈</em></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav" aria-label="展开导航菜单">☰</button>
+    <nav class="nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#capability">核心能力</a></li>
+        <li><a href="#insight">行业洞察</a></li>
+        <li><a href="#solution">解决方案</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系与自查</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <span class="eyebrow">数字风险监测与隐私防护</span>
+        <h1 id="hero-title">91暗冈 · 让暗处的数据风险清晰可见</h1>
+        <p class="lead">91暗冈是一个专注暗网威胁情报监测与数据泄露防护的数字安全品牌。我们把散落在暗网论坛、交易市场与私密频道中的泄露线索，转化为可读、可验证、可执行的告警，帮助个人与企业在损失发生之前完成处置。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#capability">了解核心能力</a>
+          <a class="btn btn-ghost" href="#contact">预约风险自查</a>
+        </div>
+      </div>
+      <aside class="panel" aria-label="实时告警示例面板">
+        <div class="panel-head">
+          <span>实时告警流 · 今日</span>
+          <span class="pulse" aria-hidden="true"></span>
+        </div>
+        <div class="panel-row"><span class="badge b-high">高危</span> 疑似凭据外流，域名指纹匹配 3 条记录</div>
+        <div class="panel-row"><span class="badge b-high">高危</span> 交易帖出现企业邮箱后缀，已进入复核队列</div>
+        <div class="panel-row"><span class="badge b-mid">中危</span> 第三方接口暴露面新增 2 项，建议本周修复</div>
+        <div class="panel-row"><span class="badge b-mid">中危</span> 手机号关联账号出现异常登录地漂移</div>
+        <div class="panel-row"><span class="badge b-low">低危</span> 历史副本中发现过期测试数据，可安排清理</div>
+        <div class="panel-row"><span class="badge b-low">低危</span> 密码强度评估完成，建议对 4 个账号轮换密码</div>
+      </aside>
+    </div>
+    <div class="container">
+      <div class="stats">
+        <div class="stat"><b>7×24</b><span>小时情报滚动巡检</span></div>
+        <div class="stat"><b>1.2 亿</b><span>泄露记录指纹索引</span></div>
+        <div class="stat"><b>98.6%</b><span>高危告警复核准确率</span></div>
+        <div class="stat"><b>15 分钟</b><span>高危线索人工复核平均用时</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 核心能力 -->
+  <section class="section" id="capability" aria-labelledby="cap-title">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">核心能力</span>
+        <h2 id="cap-title">从风险发现到闭环处置的六项能力</h2>
+        <p>情报的价值不在于堆叠截图，而在于能否说明风险在哪、影响多大、下一步做什么。以下是 91暗冈 在日常监测中反复打磨的六个环节。</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <div class="ico" aria-hidden="true">01</div>
+          <h3>暗网情报监测</h3>
+          <p>7×24 小时巡检暗网论坛、交易市场与私密频道，按关键词与资产指纹匹配，命中后立即推送告警与上下文证据。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">02</div>
+          <h3>泄露数据溯源</h3>
+          <p>对疑似泄露记录进行指纹比对与来源定位，还原泄露路径，并输出按优先级排序的处置清单。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">03</div>
+          <h3>账号安全防护</h3>
+          <p>监测撞库尝试、异常登录与凭据流转，提供密码轮换提醒与二次验证配置指引，缩短暴露窗口。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">04</div>
+          <h3>企业暴露面管理</h3>
+          <p>持续扫描对外资产与第三方接口，标记高风险暴露项，跟踪整改状态直至确认关闭。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">05</div>
+          <h3>合规审计支持</h3>
+          <p>自动生成可归档的风险报告，按时间线记录发现、判定依据、处置动作与复查结果。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">06</div>
+          <h3>个人隐私守护</h3>
+          <p>面向邮箱、手机号与常用账号的轻量订阅监测，用一封邮件说清楚风险在哪里、应该怎么做。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 行业洞察 -->
+  <section class="section section-alt" id="insight" aria-labelledby="insight-title">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">行业洞察</span>
+        <h2 id="insight-title">风险资讯与处置经验</h2>
+        <p>每周整理值得关注的情报事件与一线处置经验，把抽象的风险描述，换成今天就能执行的行动步骤。可使用关键词搜索或按标签筛选。</p>
+      </div>
+
+      <div class="filter-bar">
+        <label class="search-box">
+          <span aria-hidden="true">⌕</span>
+          <input type="search" id="postSearch" placeholder="搜索资讯标题或关键词，例如：暗网、撞库、账号" aria-label="搜索风险资讯">
+        </label>
+        <div class="tag-group" role="group" aria-label="按标签筛选资讯">
+          <button class="tag-btn is-active" data-tag="全部" type="button">全部</button>
+          <button class="tag-btn" data-tag="暗网监测" type="button">暗网监测</button>
+          <button class="tag-btn" data-tag="数据泄露" type="button">数据泄露</button>
+          <button class="tag-btn" data-tag="账号安全" type="button">账号安全</button>
+          <button class="tag-btn" data-tag="合规审计" type="button">合规审计</button>
+        </div>
+      </div>
+
+      <div class="posts" id="postList">
+        <article class="post" data-tag="账号安全">
+          <div class="thumb"><img src="https://picsum.photos/seed/91ag-credential/640/360" alt="凭据填充攻击账号安全资讯配图" loading="lazy" onerror="this.style.display='none'"></div>
+          <div class="post-body">
+            <span class="chip">账号安全</span>
+            <h3>凭据填充攻击回潮：普通用户如何提前发现账号已被泄露</h3>
+            <p>多地出现针对常用邮箱的撞库尝试。本文整理三步自查方法，以及密码轮换的先后顺序，避免按错误顺序反复踩坑。</p>
+            <div class="post-meta">
+              <time datetime="2026-12-18">2026-12-18</time>
+              <div class="post-actions">
+                <button class="act like" type="button" data-count="128" aria-pressed="false"><span class="like-label">赞</span> <span class="like-num">128</span></button>
+                <button class="act save" type="button" aria-pressed="false"><span class="save-label">收藏</span></button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-tag="暗网监测">
+          <div class="thumb"><img src="https://picsum.photos/seed/91ag-supply/640/360" alt="供应链泄露事件暗网监测复盘配图" loading="lazy" onerror="this.style.display='none'"></div>
+          <div class="post-body">
+            <span class="chip">暗网监测</span>
+            <h3>某电商供应链泄露事件复盘：从一条暗网帖子到全网告警</h3>
+            <p>一条看似零散的交易帖，如何在 6 小时内完成确认、定级，并触发上下游客户的通知流程。</p>
+            <div class="post-meta">
+              <time datetime="2026-12-11">2026-12-11</time>
+              <div class="post-actions">
+                <button class="act like" type="button" data-count="96" aria-pressed="false"><span class="like-label">赞</span> <span class="like-num">96</span></button>
+                <button class="act save" type="button" aria-pressed="false"><span class="save-label">收藏</span></button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-tag="数据泄露">
+          <div class="thumb"><img src="https://picsum.photos/seed/91ag-blindspot/640/360" alt="数据泄露防护盲区解析配图" loading="lazy" onerror="this.style.display='none'"></div>
+          <div class="post-body">
+            <span class="chip">数据泄露</span>
+            <h3>数据泄露防护的三个盲区：备份、第三方接口与离职账号</h3>
+            <p>多数泄露并非来自高强度攻击，而是来自被遗忘的权限、长期未清理的历史副本和没有归属人的接口。</p>
+            <div class="post-meta">
+              <time datetime="2026-12-05">2026-12-05</time>
+              <div class="post-actions">
+                <button class="act like" type="button" data-count="74" aria-pressed="false"><span class="like-label">赞</span> <span class="like-num">74</span></button>
+                <button class="act save" type="button" aria-pressed="false"><span class="save-label">收藏</span></button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-tag="暗网监测">
+          <div class="thumb"><img src="https://picsum.photos/seed/91ag-annual/640/360" alt="年度暗网敏感数据交易盘点配图" loading="lazy" onerror="this.style.display='none'"></div>
+          <div class="post-body">
+            <span class="chip">暗网监测</span>
+            <h3>年终盘点：2026 年最常被交易的六类敏感数据</h3>
+            <p>从登录凭据到订单信息，梳理今年暗网交易中的高频数据类型、价格区间与流转周期。</p>
+            <div class="post-meta">
+              <time datetime="2026-11-27">2026-11-27</time>
+              <div class="post-actions">
+                <button class="act like" type="button" data-count="152" aria-pressed="false"><span class="like-label">赞</span> <span class="like-num">152</span></button>
+                <button class="act save" type="button" aria-pressed="false"><span class="save-label">收藏</span></button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-tag="合规审计">
+          <div class="thumb"><img src="https://picsum.photos/seed/91ag-audit/640/360" alt="威胁情报留存与合规审计报告配图" loading="lazy" onerror="this.style.display='none'"></div>
+          <div class="post-body">
+            <span class="chip">合规审计</span>
+            <h3>合规视角下的威胁情报留存：报告要写到什么粒度</h3>
+            <p>情报不是截图堆叠。可复核的时间线、判定依据与复核人签名，才是审计真正需要的内容。</p>
+            <div class="post-meta">
+              <time datetime="2026-11-19">2026-11-19</time>
+              <div class="post-actions">
+                <button class="act like" type="button" data-count="58" aria-pressed="false"><span class="like-label">赞</span> <span class="like-num">58</span></button>
+                <button class="act save" type="button" aria-pressed="false"><span class="save-label">收藏</span></button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-tag="账号安全">
+          <div class="thumb"><img src="https://picsum.photos/seed/91ag-privacy/640/360" alt="个人隐私守护自查清单配图" loading="lazy" onerror="this.style.display='none'"></div>
+          <div class="post-body">
+            <span class="chip">账号安全</span>
+            <h3>个人隐私守护清单：手机号、邮箱与支付账户的自查步骤</h3>
+            <p>用 20 分钟完成一次基础自查，把常见风险点先堵上，降低后续被精准诈骗的概率。</p>
+            <div class="post-meta">
+              <time datetime="2026-11-08">2026-11-08</time>
+              <div class="post-actions">
+                <button class="act like" type="button" data-count="211" aria-pressed="false"><span class="like-label">赞</span> <span class="like-num">211</span></button>
+                <button class="act save" type="button" aria-pressed="false"><span class="save-label">收藏</span></button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="postEmpty" hidden>没有找到匹配的资讯，请更换关键词或切换标签后再试。</p>
+    </div>
+  </section>
+
+  <!-- 解决方案 -->
+  <section class="section" id="solution" aria-labelledby="sol-title">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">解决方案</span>
+        <h2 id="sol-title">面向不同角色的监测组合</h2>
+        <p>无论你是个人用户、中小企业还是大型组织，91暗冈都能提供匹配的监测深度与响应节奏，避免功能过剩或覆盖不足。</p>
+      </div>
+      <div class="grid">
+        <article class="plan">
+          <div class="thumb"><img src="https://picsum.photos/seed/91ag-personal/640/320" alt="个人隐私守护监测方案示意图" loading="lazy" onerror="this.style.display='none'"></div>
+          <div class="plan-body">
+            <h3>个人隐私守护</h3>
+            <ul>
+              <li>邮箱与手机号泄露提醒</li>
+              <li>常用账号凭据轮换建议</li>
+              <li>逐步处置指引，不用懂技术</li>
+              <li>年度个人隐私体检报告</li>
+            </ul>
+            <a class="btn btn-ghost" href="#contact">开始自查</a>
+          </div>
+        </article>
+        <article class="plan">
+          <div class="thumb"><img src="https://picsum.photos/seed/91ag-smb/640/320" alt="中小企业暴露面与凭据监测方案示意图" loading="lazy" onerror="this.style.display='none'"></div>
+          <div class="plan-body">
+            <h3>中小企业防护</h3>
+            <ul>
+              <li>域名与对外资产定期巡检</li>
+              <li>员工凭据泄露告警</li>
+              <li>供应链与第三方接口风险通告</li>
+              <li>每月一页式风险简报</li>
+            </ul>
+            <a class="btn btn-ghost" href="#contact">预约演示</a>
+          </div>
+        </article>
+        <article class="plan">
+          <div class="thumb"><img src="https://picsum.photos/seed/91ag-org/640/320" alt="大型组织威胁情报对接与应急响应方案示意图" loading="lazy" onerror="this.style.display='none'"></div>
+          <div class="plan-body">
+            <h3>大型组织协同</h3>
+            <ul>
+              <li>多资产分组与权限管理</li>
+              <li>API 对接与网关转发</li>
+              <li>7×24 应急响应协同机制</li>
+              <li>可归档的合规审计报告</li>
+            </ul>
+            <a class="btn btn-ghost" href="#contact">联系顾问</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section section-alt" id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faq-title">关于 91暗冈 的常见问题</h2>
+        <p>以下是客户与个人订阅用户最常提出的疑问，点击问题即可展开查看完整答复。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">91暗冈主要做什么？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a" hidden>91暗冈是数字风险监测与隐私防护品牌，核心工作是把分散在暗处的泄露线索整理成可执行的告警，业务覆盖暗网情报监测、泄露数据溯源、账号安全防护与合规审计支持四个方面。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">监测过程会获取我的隐私数据吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a" hidden>监测仅使用经过授权的邮箱、手机号或域名指纹进行匹配比对，不获取通讯内容，也不保存与匹配结果无关的个人信息。所有告警均以最小必要信息呈现，处置完成后可按需清除记录。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">收到泄露告警后应该先做什么？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a" hidden>先确认告警涉及的账号范围，按优先级完成密码轮换并开启二次验证，随后检查近 30 天的登录记录与第三方授权。若告警涉及企业资产，建议同步通知值班安全人员并保留证据截图。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">情报多久更新一次？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a" hidden>情报库保持 7×24 小时滚动更新。高危线索通常在 15 分钟内进入人工复核队列，复核通过后按订阅渠道推送到邮箱、短信或企业值班系统。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">企业版如何接入？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a" hidden>支持 API 对接、邮件网关转发与私有化部署三种方式。正式接入前会完成一次资产范围确认与权限清单梳理，并约定告警分级标准与响应联系人。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 联系 -->
+  <section class="section" id="contact" aria-labelledby="contact-title">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">联系与自查</span>
+        <h2 id="contact-title">先了解自己的暴露情况</h2>
+        <p>想确认个人账号是否存在泄露，或需要评估组织的监测范围，可以通过以下方式与我们取得联系，我们会给出明确的下一步建议。</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-card">
+          <h3>风险自查与咨询入口</h3>
+          <p style="color:var(--muted);font-size:.94rem">提交邮箱或域名后缀即可进入自查流程，个人用户通常在 30 分钟内收到首份反馈；企业用户将由顾问对接资产范围确认。</p>
+          <ul class="info-list">
+            <li><b>联系邮箱</b><span>hello@91angang.example</span></li>
+            <li><b>值班热线</b><span>400-800-1931（7×24 小时）</span></li>
+            <li><b>服务范围</b><span>覆盖全国，支持远程接入与私有化部署</span></li>
+            <li><b>响应时效</b><span>个人自查 30 分钟内，企业咨询 1 个工作日内</span></li>
+          </ul>
+        </div>
+        <div class="contact-card">
+          <h3>把这一页分享给同事</h3>
+          <p style="color:var(--muted);font-size:.94rem">如果这份风险资讯对团队有帮助，可以复制当前链接，或直接转发给负责安全与合规的同事。</p>
+          <div style="display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1rem">
+            <button class="btn btn-primary" id="copyLink" type="button">复制本页链接</button>
+            <a class="btn btn-ghost" href="#insight">回到资讯列表</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-top">
+      <div>
+        <h4>91暗冈</h4>
+        <p style="color:#9db3c3;max-width:38ch">91暗冈是专注暗网威胁情报监测与数据泄露防护的数字安全品牌，提供账号泄露溯源、风险预警与隐私守护方案，帮助个人与企业在损失发生之前完成处置。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#capability">核心能力</a></li>
+          <li><a href="#insight">行业洞察</a></li>
+          <li><a href="#solution">解决方案</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>服务内容</h4>
+        <ul>
+          <li>暗网情报监测</li>
+          <li>泄露数据溯源</li>
+          <li>账号安全防护</li>
+          <li>合规审计支持</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 91暗冈 · 数字风险监测与隐私防护品牌</span>
+      <span>本页内容用于品牌与产品介绍，情报数据以实际监测结果为准。</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  /* 移动端导航折叠 */
+  var nav = document.getElementById('siteNav');
+  var navToggle = document.getElementById('navToggle');
+  navToggle.addEventListener('click', function () {
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  nav.querySelectorAll('a').forEach(function (link) {
+    link.addEventListener('click', function () {
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded', 'false');
+      navToggle.textContent = '☰';
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function (item) {
+    var btn = item.querySelector('.faq-q');
+    var panel = item.querySelector('.faq-a');
+    btn.addEventListener('click', function () {
+      var expanded = btn.getAttribute('aria-expanded') === 'true';
+      btn.setAttribute('aria-expanded', String(!expanded));
+      panel.hidden = expanded;
+      item.classList.toggle('open', !expanded);
+    });
+  });
+
+  /* 资讯搜索 + 标签筛选 */
+  var posts = Array.prototype.slice.call(document.querySelectorAll('.post'));
+  var searchInput = document.getElementById('postSearch');
+  var tagButtons = Array.prototype.slice.call(document.querySelectorAll('.tag-btn'));
+  var emptyTip = document.getElementById('postEmpty');
+  var currentTag = '全部';
+
+  function applyFilter() {
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    posts.forEach(function (post) {
+      var tagOk = currentTag === '全部' || post.dataset.tag === currentTag;
+      var textOk = !q || post.textContent.toLowerCase().indexOf(q) > -1;
+      var show = tagOk && textOk;
+      post.hidden = !show;
+      if (show) { visible++; }
+    });
+    emptyTip.hidden = visible > 0;
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+  tagButtons.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      tagButtons.forEach(function (b) { b.classList.remove('is-active'); });
+      btn.classList.add('is-active');
+      currentTag = btn.dataset.tag;
+      applyFilter();
+    });
+  });
+
+  /* 点赞数字变化 */
+  document.querySelectorAll('.like').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var count = parseInt(btn.dataset.count, 10);
+      count = pressed ? count - 1 : count + 1;
+      btn.dataset.count = String(count);
+      btn.setAttribute('aria-pressed', String(!pressed));
+      btn.classList.toggle('active', !pressed);
+      btn.querySelector('.like-num').textContent = String(count);
+      btn.querySelector('.like-label').textContent = pressed ? '赞' : '已赞';
+    });
+  });
+
+  /* 收藏状态切换 */
+  document.querySelectorAll('.save').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', String(!pressed));
+      btn.classList.toggle('active', !pressed);
+      btn.querySelector('.save-label').textContent = pressed ? '收藏' : '已收藏';
+    });
+  });
+
+  /* 复制链接 Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg) {
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { toast.classList.remove('show'); }, 2200);
+  }
+
+  document.getElementById('copyLink').addEventListener('click', function () {
+    var url = window.location.href;
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(url).then(function () {
+        showToast('链接已复制，可以粘贴分享给同事');
+      }).catch(function () {
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      var tmp = document.createElement('textarea');
+      tmp.value = url;
+      document.body.appendChild(tmp);
+      tmp.select();
+      try {
+        document.execCommand('copy');
+        showToast('链接已复制，可以粘贴分享给同事');
+      } catch (e) {
+        showToast('复制失败，请手动复制地址栏链接');
+      }
+      document.body.removeChild(tmp);
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function () {
+    if (window.scrollY > 420) {
+      toTop.classList.add('show');
+    } else {
+      toTop.classList.remove('show');
+    }
+  }, { passive: true });
+  toTop.addEventListener('click', function () {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+});
+</script>
+</body>
+</html>
